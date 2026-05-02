@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-image: url('../images/background.jpeg');
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+}
+
+.fluid-container {
+    width: 90%;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.row::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+[class*="col-"] {
+    float: left;
+    padding: 30px;
+    min-height: 250px;
+}
+
+.header-box, .footer-box {
+    width: 100%;
+    text-align: center;
+    background-color: #34495e;
+    color: #ffffff;
+    padding: 40px;
+    border-radius: 10px 10px 0 0;
+}
+
+.footer-box { border-radius: 0 0 10px 10px; margin-top: 20px; font-size: 0.9em;}
+
+.col-left { width: 20%; }
+.col-mid { width: 50%; text-align: center; }
+.col-right { width: 30%; }
+.col-third { width: 33.33%; }
+
+#recipe-title { margin: 0; color: #f1c40f; font-size: 3em; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+.author-name { font-weight: bold; font-size: 1.2em; color: #ecf0f1; }
+.math-symbol { font-weight: bold; font-size: 1.5em; color: #34495e; }
+.main-img { width: 100%; border-radius: 15px; border: 8px solid #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.list-data { line-height: 2; font-size: 1.1em; }
+.small-input { width: 60px; padding: 5px; }
+
+/* Styling h2 to look like h3 if you preferred the smaller size */
+h2 { font-size: 1.5em; margin-top: 0; }
